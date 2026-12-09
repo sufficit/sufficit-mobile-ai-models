@@ -231,7 +231,7 @@ Repo é público — distribuição direta do `.apk` em dois lugares, mesmo buil
 
 - **GitHub Releases** (recomendado, mais descobrível): https://github.com/sufficit/sufficit-mobile-ai-models/releases/latest
 - Bucket GCS (mantido por compatibilidade com links já distribuídos):
-  - **Sempre a versão mais recente**: https://storage.googleapis.com/suff-public/sufficit-mobile-ai-models/sufficit-mobile-ai-models-latest.apk
+  - **Sempre a versão mais recente**: https://storage.sufficit.com.br/sufficit-mobile-ai-models/sufficit-mobile-ai-models-latest.apk
   - Histórico por versão: `gs://suff-public/sufficit-mobile-ai-models/releases/sufficit-mobile-ai-models-v<versionName>-<versionCode>.apk`
 
 `.github/workflows/release.yml` builda e publica automaticamente a cada push em `main` que
